@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   maturin_version: "1"
-  version: "0.5.1"
+  version: "0.6.0"
 
 package:
   name: ryaml
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/ryaml/ryaml-${{ version }}.tar.gz
-  sha256: b092d15521016f567aace04365d0aa36bea4270f34ebe264ef9e071cea0a8381
+  sha256: b9bfd0f445e3e53d5d6beb20b2db9188cce908cf3d626b88c524c978ab3e77f6
 
 build:
-  number: 1
+  number: 0
   script:
     - ${{ PYTHON }} -m pip install . -vv
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
